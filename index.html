@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> KCleaning - Professional Cleaning Service</title>
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🧹</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsivo.css">
+    </head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo-container">
+                <img class="logo-image" src="./imagens/Logo-Kcleaning.png" alt="Logo">
+                <span class="logo-text">Kcleaning</span>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+     <section class="hero" id="home">
+        <h1>Your Home Sparkling Clean, Always!</h1>
+        <p>Professional cleaning service with quality and dedication</p>
+        <button class="cta-button" onclick="scrollToContact()">
+            Get Your Free Quote
+        </button>
+    </section>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Services -->
+        <section class="services" id="services">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Dusting</h3>
+                    <p>Complete dusting of all surfaces, furniture, and hard-to-reach areas</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚿</div>
+                    <h3>Cleaning Bathrooms</h3>
+                    <p>Deep cleaning and sanitization of bathrooms, leaving them spotless</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛏️</div>
+                    <h3>Making Beds</h3>
+                    <p>Professional bed making with fresh linens and attention to detail</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧹</div>
+                    <h3>Mopping & Vacuuming</h3>
+                    <p>Thorough floor cleaning including mopping and vacuuming all areas</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🍳</div>
+                    <h3>Kitchen Cleaning</h3>
+                    <p>Complete kitchen cleaning including appliances, counters, and cabinets</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏡</div>
+                    <h3>Complete Home Care</h3>
+                    <p>Everything your home needs to shine and feel welcoming!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me -->
+        <section class="about" id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-placeholder" onclick="document.getElementById('aboutImageInput').click()">
+                        <div class="placeholder-content">
+                            👤
+                            <p>Your photo here</p>
+                        </div>
+                        <img id="aboutImg" alt="About me">
+                    </div>
+                    <input type="file" id="aboutImageInput" accept="image/*" style="display: none;" onchange="loadAboutImage(event)">
+                </div>
+                <div class="about-text">
+                    <h3>Hello! I'm Karina Pereira!</h3>
+                    <p> I’m a cleaning and organizing professional dedicated to turning every space into a clean, comfortable, and harmonious environment.I take care of your home with love, attention, and commitment — treating it as if it were my own.My mission is to bring balance and freshness to your daily life through organization and cleanliness. From deep cleaning to detailed organizing, every service is done with care and precision, ensuring your home feels peaceful, inviting, and truly yours.
+                    Let me handle the cleaning so you can enjoy what really matters — your time, comfort, and peace of mind.</p>
+                    <p>I use quality products and professional techniques to ensure the best results. Your satisfaction is my priority!</p>
+                    <div class="about-features">
+                        <div class="feature-item">✓ Qualified professional</div>
+                        <div class="feature-item">✓ Punctuality & commitment</div>
+                        <div class="feature-item">✓ Quality products</div>
+                        <div class="feature-item">✓ Attention to detail</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="gallery" id="gallery">
+            <h2>Our Work</h2>
+            <div class="gallery-grid">
+    <div class="gallery-item" onclick="document.getElementById('galleryInput1').click()">
+        <span class="gallery-label">BEFORE</span>
+        <div class="gallery-placeholder">
+            📷
+            <p>Click to add image</p>
+        </div>
+        <img id="galleryImg1" alt="Gallery image 1">
+        <input type="file" id="galleryInput1" accept="image/*" style="display: none;" onchange="loadGalleryImage(event, 1)">
+    </div>
+    <div class="gallery-item" onclick="document.getElementById('galleryInput2').click()">
+        <span class="gallery-label">AFTER</span>
+        <div class="gallery-placeholder">
+            📷
+            <p>Click to add image</p>
+        </div>
+        <img id="galleryImg2" alt="Gallery image 2">
+        <input type="file" id="galleryInput2" accept="image/*" style="display: none;" onchange="loadGalleryImage(event, 2)">
+    </div>
+    <div class="gallery-item" onclick="document.getElementById('galleryInput3').click()">
+        <span class="gallery-label">BEFORE</span>
+        <div class="gallery-placeholder">
+            📷
+            <p>Click to add image</p>
+        </div>
+        <img id="galleryImg3" alt="Gallery image 3">
+        <input type="file" id="galleryInput3" accept="image/*" style="display: none;" onchange="loadGalleryImage(event, 3)">
+    </div>
+    <div class="gallery-item" onclick="document.getElementById('galleryInput4').click()">
+        <span class="gallery-label">AFTER</span>
+        <div class="gallery-placeholder">
+            📷
+            <p>Click to add image</p>
+        </div>
+        <img id="galleryImg4" alt="Gallery image 4">
+        <input type="file" id="galleryInput4" accept="image/*" style="display: none;" onchange="loadGalleryImage(event, 4)">
+    </div>
+    <div class="gallery-item" onclick="document.getElementById('galleryInput5').click()">
+        <span class="gallery-label">BEFORE</span>
+        <div class="gallery-placeholder">
+            📷
+            <p>Click to add image</p>
+        </div>
+        <img id="galleryImg5" alt="Gallery image 5">
+        <input type="file" id="galleryInput5" accept="image/*" style="display: none;" onchange="loadGalleryImage(event, 5)">
+    </div>
+    <div class="gallery-item" onclick="document.getElementById('galleryInput6').click()">
+        <span class="gallery-label">AFTER</span>
+        <div class="gallery-placeholder">
+            📷
+            <p>Click to add image</p>
+        </div>
+        <img id="galleryImg6" alt="Gallery image 6">
+        <input type="file" id="galleryInput6" accept="image/*" style="display: none;" onchange="loadGalleryImage(event, 6)">
+    </div>
+</div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact" id="contact">
+            <h2>Get in Touch</h2>
+            <p>We're ready to transform your space!</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span>+1 (973) 814-0512</span>
+                </div>
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>kcleaning3392@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>New Jersey</span>
+                </div>
+            </div>
+            <button class="cta-button" onclick="window.open('https://wa.me/19738140512', '_blank')">
+                💬 WhatsApp
+            </button>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="social-section">
+                <h3>Follow Us on Social Media</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link" title="Facebook" target="_blank">
+                        <span style="font-family: Arial, sans-serif; font-weight: bold;">f</span>
+                    </a>
+                    <a href="https://www.instagram.com/kcleaning3392/?utm_source=ig_web_button_share_sheet" class="social-link" title="Instagram" target="_blank">
+                     <img src="./imagens/instagram.png" alt="">
+                    </a>
+                </div>
+            </div>
+            <p>&copy; 2025 KCleaning - Professional Cleaning Service. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+
+         let aboutImageSet = false;
+
+        // Carregar imagens ao iniciar
+        window.addEventListener('DOMContentLoaded', async () => {
+            await loadStoredImages();
+        });
+
+        async function loadStoredImages() {
+            try {
+                // Carregar imagens da galeria
+                for (let i = 1; i <= 6; i++) {
+                    const result = await window.storage.get(`gallery-image-${i}`, true);
+                    if (result && result.value) {
+                        const img = document.getElementById(`galleryImg${i}`);
+                        const item = img.parentElement;
+                        img.src = result.value;
+                        item.classList.add('has-image');
+                    }
+                }
+            } catch (error) {
+                console.log('No stored images found or error loading:', error);
+            }
+        }
+
+        function loadAboutImage(event) {
+            if (aboutImageSet) {
+                alert('You can only set your photo once!');
+                return;
+            }
+            
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const img = document.getElementById('aboutImg');
+                    const placeholder = img.parentElement;
+                    img.src = e.target.result;
+                    placeholder.classList.add('has-image');
+                    placeholder.style.cursor = 'default';
+                    aboutImageSet = true;
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        async function loadGalleryImage(event, number) {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = async function(e) {
+                    const tempImg = new Image();
+                    tempImg.onload = async function() {
+                        if (tempImg.width === 900 && tempImg.height === 1600) {
+                            const img = document.getElementById('galleryImg' + number);
+                            const item = img.parentElement;
+                            img.src = e.target.result;
+                            item.classList.add('has-image');
+                            
+                            // Salvar no armazenamento compartilhado
+                            try {
+                                await window.storage.set(`gallery-image-${number}`, e.target.result, true);
+                                console.log(`Image ${number} saved successfully!`);
+                            } catch (error) {
+                                console.error('Error saving image:', error);
+                                alert('Error saving image. Please try again.');
+                            }
+                        } else {
+                            alert('Image must be exactly 900x1600 pixels. Your image is ' + tempImg.width + 'x' + tempImg.height + ' pixels.');
+                        }
+                    };
+                    tempImg.src = e.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        function scrollToContact() {
+            document.getElementById('contact').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+
+        // Smooth scroll for all internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .gallery-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s, transform 0.6s';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
